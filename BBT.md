@@ -2,16 +2,16 @@
 -----------------
 
 |Test ID|Test Description|Initial Condition|Test Procedure|Expected Results|Actual Results|
-| ---|---|---|---|---|---|
-Temp_acc-warm|Test the temperature accuracy of the refrigerator on the warmest setting|Refrigerator on, door closed, warm setting, temperature stabilized|
-Temp_acc-mid|Test the temperature accuracy of the refrigerator on the mid setting|Refrigerator on, door closed, mid setting, temperature stabilized|
-Temp_acc-cold|Test the temperature accuracy of the refrigerator on the coldest setting|Refrigerator on, door closed, cold setting, temperature stabilized|
-Off_mode|Test the "off" setting|Refrigerator on, door closed, off setting|
-LED_function|Test the function of the setpoint LEDs|Rerfrigerator on, door open, any setting|
+|---|---|---|---|---|---|
+Temp_acc-warm|Test the temperature accuracy of the refrigerator on the warmest setting|Refrigerator on, door closed, warm setting, temperature stabilized|Set refrigerator to COLD setting. Install thermocouple in center of FF compartment and measure temperature over minimum 8 hour period.|Max, min, and average FF temperature within 1 degree F of reference production unit.|
+Temp_acc-mid|Test the temperature accuracy of the refrigerator on the mid setting|Refrigerator on, door closed, mid setting, temperature stabilized|Set refrigerator to COLDER setting. Install thermocouple in center of FF compartment and measure temperature over minimum 8 hour period.|Max, min, and average FF temperature within 1 degree F of reference production unit.|
+Temp_acc-cold|Test the temperature accuracy of the refrigerator on the coldest setting|Refrigerator on, door closed, cold setting, temperature stabilized|Set refrigerator to COLDEST setting. Install thermocouple in center of FF compartment and measure temperature over minimum 8 hour period.|Max, min, and average FF temperature within 1 degree F of reference production unit.|
+Off_mode|Test the "off" setting|Refrigerator on, door closed, off setting|Set refrigerator to OFF setting. Observe unit over 8 hour period to ensure both compressor and defrost heater remain off.|
+LED_function|Test the function of the setpoint LEDs|Rerfrigerator on, door open, any setting|Open refrigerator door and inspect lighting. Lighting must turn on immediately and remain on for the entire duration the door is open.|
 Defrost_temp|Evaluate the FZ temperatures during defrost cycle|Rerfrigerator on, door closed, mid setting, temperature stabilized|
-Defrost_duration|Evaluate the duration of the defrost cycle|Rerfrigerator on, door closed, mid setting, temperature stabilized|
-Force_defrost|Test the force defrost function|Rerfrigerator on, door closed, mid setting, temperature stabilized|
-Adaptive_defrost|Evaluate adaptive defrost algorithm|Rerfrigerator on, door closed, mid setting|
+Defrost_duration|Evaluate the duration of the defrost cycle|Rerfrigerator on, door closed, mid setting, temperature stabilized|Initiate a defrost cycle by pressing the door switch 3 times within 5 seconds and inspect unit to ensure defrost heater activates. Measure length of defrost cycle. Defrost cycle must be less than or equal to the duration specified in the software (currently 30 minutes)|
+Force_defrost|Test the force defrost function|Rerfrigerator on, door closed, mid setting, temperature stabilized|Initiate a defrost cycle by pressing the door switch 3 times within 5 seconds and inspect unit to ensure defrost heater activates.|
+Adaptive_defrost|Evaluate adaptive defrost algorithm|Rerfrigerator on, door closed, mid setting|Reset unit by unplugging and re-plugging. Activate door switch once every 3 seconds for 300 seconds (100x activations) and measure the time between unit reset and the first defrost cycle. Confirm this matches with defrost algorithm.|
 FF_lighting|Test the function of the FF LED lighting|Refrigerator on, door closed, any setting|
-MilkyWeigh_function|Test the function of the scale in the refrigerator|Rerfrigerator on, door closed, mid setting, connected to WIFI|
-Firebase_data|Verify data updates in Firebase|Rerfrigerator on, door closed, mid setting, connected to WIFI|
+MilkyWeigh_function|Test the function of the scale in the refrigerator|Rerfrigerator on, door closed, mid setting, connected to WIFI|Connect the milky weigh via USB. Connect to refrigerator using milky weigh app. Place milk on scale and verify scale is functioning as intended.|
+Firebase_data|Verify data updates in Firebase|Rerfrigerator on, door closed, mid setting, connected to WIFI|Connect to Firebase account and verify data updates.|All data updates as intended when refrigerator is connected to wifi network.|
